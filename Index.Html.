@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yeat — виконавець</title>
+    <meta name="description" content="Yeat — американський реп-виконавець. Біографія, популярні треки, альбоми та стиль музики.">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #0e0e0e;
+            color: #eaeaea;
+            line-height: 1.6;
+        }
+
+        header {
+            padding: 60px 20px;
+            text-align: center;
+            background: linear-gradient(180deg, #111, #000);
+        }
+
+        header h1 {
+            font-size: 3rem;
+            letter-spacing: 2px;
+        }
+
+        header p {
+            margin-top: 10px;
+            color: #9f9f9f;
+        }
+
+        section {
+            max-width: 900px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        section h2 {
+            margin-bottom: 20px;
+            font-size: 1.8rem;
+            border-left: 4px solid #6f6f6f;
+            padding-left: 10px;
+        }
+
+        ul {
+            list-style: none;
+        }
+
+        ul li {
+            padding: 8px 0;
+            border-bottom: 1px solid #222;
+        }
+
+        .albums li span {
+            color: #9f9f9f;
+            font-size: 0.9rem;
+        }
+
+        .platforms li {
+            display: inline-block;
+            margin-right: 15px;
+            color: #cfcfcf;
+        }
+
+        footer {
+            margin-top: 60px;
+            padding: 20px;
+            text-align: center;
+            font-size: 0.9rem;
+            color: #777;
+            border-top: 1px solid #222;
+        }
+
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 2.2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Yeat</h1>
+    <p>Американський реп-виконавець</p>
+</header>
+
+<section>
+    <h2>Про виконавця</h2>
+    <p>
+        Yeat — американський реп-виконавець та автор пісень, який здобув популярність
+        завдяки унікальному звучанню, експериментальним бітам і впізнаваному вокалу.
+        Його стиль поєднує сучасний хіп-хоп, trap та альтернативну атмосферу.
+    </p>
+</section>
+
+<section>
+    <h2>Популярні треки</h2>
+    <ul>
+        <li>Money So Big</li>
+        <li>Sorry Bout That</li>
+        <li>Get Busy</li>
+        <li>Out the Way</li>
+        <li>Talk</li>
+        <li>Flawlëss</li>
+    </ul>
+</section>
+
+<section>
+    <h2>Альбоми</h2>
+    <ul class="albums">
+        <li>Alive <span>(2021)</span></li>
+        <li>4L <span>(2021)</span></li>
+        <li>Up 2 Më <span>(2021)</span></li>
+        <li>Lyfë <span>(2022)</span></li>
+        <li>AfterLyfe <span>(2023)</span></li>
+        <li>2093 <span>(2024)</span></li>
+    </ul>
+</section>
+
+<section>
+    <h2>Стиль та звучання</h2>
+    <p>
+        Музика Yeat вирізняється агресивними басами, футуристичним продакшном
+        та нестандартною подачею вокалу. Його треки часто мають темний,
+        енергійний вайб і добре підходять для нічних плейлистів.
+    </p>
+</section>
+
+<section>
+    <h2>Платформи</h2>
+    <ul class="platforms">
+        <li>Spotify</li>
+        <li>Apple Music</li>
+        <li>YouTube</li>
+        <li>SoundCloud</li>
+    </ul>
+</section>
+
+<footer>
+    <p>Неофіційний фан-сайт. Вся інформація наведена з ознайомчою метою.</p>
+</footer>
+
+</body>
+</html>
